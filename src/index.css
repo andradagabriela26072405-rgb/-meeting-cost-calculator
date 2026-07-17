@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-[#07110c] text-slate-100 antialiased; background-image: radial-gradient(circle at 18% 0%, rgba(52, 211, 153, .10), transparent 28rem), radial-gradient(circle at 92% 20%, rgba(99, 102, 241, .11), transparent 26rem); }
+  button, select, input, textarea { font: inherit; }
+}
+@layer components {
+  .card { @apply rounded-2xl border border-white/10 bg-slate-900/60 shadow-xl shadow-black/10 backdrop-blur; }
+  .eyebrow { @apply text-xs font-bold uppercase tracking-[0.16em] text-emerald-300/90; }
+  .action-button { @apply inline-flex items-center justify-center rounded-xl px-5 py-3 text-sm font-bold transition focus:outline-none focus:ring-2 focus:ring-emerald-300 focus:ring-offset-2 focus:ring-offset-slate-950; }
+}

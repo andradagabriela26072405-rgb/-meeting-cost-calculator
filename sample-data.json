@@ -1,0 +1,28 @@
+[
+  {
+    "title": "Weekly product sync",
+    "participants": 6,
+    "averageAnnualSalary": 95000,
+    "currency": "USD",
+    "agenda": "Review sprint progress, surface blockers, and confirm priorities for the coming week."
+  },
+  {
+    "title": "Client discovery call",
+    "participants": 4,
+    "individuals": [
+      { "name": "Mara", "salary": 72000 },
+      { "name": "Alex", "salary": 88000 },
+      { "name": "Dan", "salary": 105000 },
+      { "name": "Rina", "salary": 92000 }
+    ],
+    "currency": "EUR",
+    "agenda": "Understand the client's workflow, success measures, decision process, and project timeline."
+  },
+  {
+    "title": "Operations stand-up",
+    "participants": 8,
+    "averageAnnualSalary": 82000,
+    "currency": "RON",
+    "agenda": "Each owner shares yesterday's progress, today's focus, and any blockers requiring help."
+  }
+]
